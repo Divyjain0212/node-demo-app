@@ -1,5 +1,9 @@
 const express = require("express");
 
-function greet(){
+function greet() {
     console.log("Hello");
+}
+
+function multiply(a, b) {
+    return a * b;
 }
